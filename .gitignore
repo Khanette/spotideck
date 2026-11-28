@@ -1,0 +1,11 @@
+node_modules/
+*.lnk
+*.log
+npm-debug.log*
+.env
+.env.*
+.DS_Store
+Thumbs.db
+spotideck-config.json
+synthdeck-config.json
+assets/synthdeck.ico

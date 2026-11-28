@@ -1,0 +1,26 @@
+{
+  "name": "spotideck",
+  "version": "2.0.0",
+  "description": "SPOTIDECK — Genre-adaptive frameless Spotify desktop gadget with 35 live animated scenes, Wrapped stats, and smart recommendations",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:icon": "node scripts/build-icon.js",
+    "shortcut": "node scripts/build-icon.js && powershell -ExecutionPolicy Bypass -File scripts/create-shortcuts.ps1"
+  },
+  "keywords": [
+    "spotify",
+    "spotideck",
+    "desktop-gadget",
+    "electron",
+    "adaptive-themes",
+    "synthwave",
+    "wrapped",
+    "music-player"
+  ],
+  "author": "Khanette",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^35.1.5"
+  }
+}
