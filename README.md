@@ -42,6 +42,15 @@
 
 ### Step-by-Step Installation & Usage
 
+#### Option 1: Download Prebuilt Windows `.exe` (Easiest — No Node.js Required)
+1. Go to the [GitHub Releases](https://github.com/Khanette/spotideck/releases) page.
+2. Download either:
+   - **`SPOTIDECK-2.0.0-Portable.exe`** — Zero install, double-click and run immediately.
+   - **`SPOTIDECK-Setup-2.0.0.exe`** — Standard Windows installer with Desktop & Start Menu shortcuts.
+3. Launch **SPOTIDECK** and skip straight to **[Step 3: Create Your Spotify Developer App](#step-3-create-your-spotify-developer-app-required-once)**.
+
+#### Option 2: Run from Source (Developers)
+
 #### Step 1: Clone & Install Dependencies
 ```bash
 git clone https://github.com/Khanette/spotideck.git
@@ -117,6 +126,15 @@ SPOTIDECK uses Spotify's secure **OAuth 2.0 Authorization Code Flow with PKCE** 
 ## Türkçe Rehber
 
 ### Adım Adım Kurulum ve Kullanım
+
+#### Kolay Yöntem: Hazır Windows `.exe` İndir (Node.js Gerekmez)
+1. [GitHub Releases](https://github.com/Khanette/spotideck/releases) sayfasına git.
+2. İstediğini indir:
+   - **`SPOTIDECK-2.0.0-Portable.exe`** — Kurulumsuz; indirip çift tıkladığın anda açılır.
+   - **`SPOTIDECK-Setup-2.0.0.exe`** — Klasik Windows kurulum sihirbazı (Masaüstü ve Başlat Menüsü kısayolu oluşturur).
+3. SPOTIDECK'i açtıktan sonra doğrudan **3. Adım: Spotify Developer Uygulaması Oluştur** kısmına geç.
+
+#### Geliştirici Yöntemi: Kaynak Koddan Çalıştır
 
 #### 1. Projeyi İndir ve Bağımlılıkları Kur
 Bilgisayarında **Node.js 18+** kurulu olduğundan emin ol, ardından terminalde çalıştır:

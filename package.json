@@ -6,7 +6,48 @@
   "scripts": {
     "start": "electron .",
     "build:icon": "node scripts/build-icon.js",
-    "shortcut": "node scripts/build-icon.js && powershell -ExecutionPolicy Bypass -File scripts/create-shortcuts.ps1"
+    "shortcut": "node scripts/build-icon.js && powershell -ExecutionPolicy Bypass -File scripts/create-shortcuts.ps1",
+    "dist:win": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.khanette.spotideck",
+    "productName": "SPOTIDECK",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/spotideck.ico",
+      "package.json"
+    ],
+    "win": {
+      "icon": "assets/spotideck.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "SPOTIDECK-${version}-Portable.exe"
+    },
+    "nsis": {
+      "artifactName": "SPOTIDECK-Setup-${version}.exe",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SPOTIDECK"
+    }
   },
   "keywords": [
     "spotify",
@@ -21,6 +62,10 @@
   "author": "Khanette",
   "license": "MIT",
   "devDependencies": {
-    "electron": "^35.1.5"
+    "electron": "^35.1.5",
+    "electron-builder": "^25.1.8"
+  },
+  "dependencies": {
+    "trendomatic": "file:../trendomatic"
   }
 }
